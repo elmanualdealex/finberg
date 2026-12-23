@@ -1,4 +1,4 @@
-# 🦀 Rustacean
+# 🦀 Finberg
 
 A fast and lightweight terminal application for personal finance and investing.
 
